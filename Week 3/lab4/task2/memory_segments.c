@@ -37,3 +37,22 @@ int main() {
     free(heap_var);
     return 0;
 }
+
+
+
+#include <stdio.h>
+int jode(int a, int b) {
+    return a + b;
+}
+int ghatune(int a, int b) {
+    return a - b;
+}
+int main(){
+    int jod = jode(12, 10);
+    int ghatau = ghatune(15 ,20);
+
+    printf("the sum is %d\n", jod);
+    printf("the difference is %d\n", ghatau);
+
+    return 0;
+}
